@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9pk2l8nrz5j6?hl=es-es&gl=ES">
-    <img src="https://img.shields.io/badge/Microsoft%20Store-v1.0.0.0-0078D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Store Version" />
+    <img src="https://img.shields.io/badge/Microsoft%20Store-v1.0.1.0-0078D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Store Version" />
   </a>
   <img src="https://img.shields.io/badge/Plataforma-Windows%2010%20%2F%2011%20(x64)-1E293B?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
   <img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol%20(esES)-B91C1C?style=for-the-badge" alt="Language" />
