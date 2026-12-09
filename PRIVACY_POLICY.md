@@ -1,5 +1,5 @@
 # Política de Privacidad — AdonnES - Gestor y Traductor de AddOns
-*Última actualización: 4 de diciembre de 2026*
+*Última actualización: 9 de diciembre de 2026*
 
 **AdonnES - Gestor y Traductor de AddOns** (*AdonnES*) es una aplicación de escritorio independiente, de código abierto y sin ánimo de lucro, diseñada para la gestión, actualización y traducción comunitaria al español de complementos (addons) de World of Warcraft.
 
@@ -28,6 +28,7 @@ La aplicación realiza peticiones de red directas únicamente para cumplir sus f
 1. **GitHub (`api.github.com` / `raw.githubusercontent.com`):** Consulta metadatos públicos de versión (`version.json`) para avisar cuando existe una nueva versión disponible (en la edición publicada en Microsoft Store, la descarga e instalación de actualizaciones se realiza exclusivamente a través de Microsoft Store).
 2. **CurseForge Core API (`api.curseforge.com`):** Consulta la base de datos pública de CurseForge para buscar addons, comprobar versiones más recientes y descargar los complementos seleccionados por el usuario.
 3. **Google Generative AI (Gemini API):** Envía exclusivamente fragmentos de texto en inglés extraídos de los archivos de addons (descripciones y frases de interfaz) para obtener su traducción contextual al español. **Nunca** se envían datos personales, cuentas, correos ni datos identificables del sistema a través de esta API.
+4. **Google Apps Script (`script.google.com`):** Únicamente cuando el usuario pulsa de forma manual la opción de solicitar un adaptador para un addon experimental, envía el nombre, versión, autor público del addon y versión del juego/app al administrador para priorizar su soporte, sin incluir ningún dato personal del usuario.
 
 ---
 
