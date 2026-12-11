@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9pk2l8nrz5j6?hl=es-es&gl=ES">
-    <img src="https://img.shields.io/badge/Microsoft%20Store-v1.0.5.0-0078D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Store Version" />
+    <img src="https://img.shields.io/badge/Microsoft%20Store-v1.0.6.0-0078D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Store Version" />
   </a>
   <img src="https://img.shields.io/badge/Novedad-Chat%20Vivo%20En%20Tiempo%20Real-F59E0B?style=for-the-badge" alt="Chat Vivo" />
   <img src="https://img.shields.io/badge/Plataforma-Windows%2010%20%2F%2011%20(x64)-1E293B?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
@@ -20,7 +20,7 @@
 ---
 
 > [!IMPORTANT]
-> ### 🚀 ¡HITO MUNDIAL EN WOW! LLEGA **CHAT VIVO** (v1.0.5.0)
+> ### 🚀 ¡HITO MUNDIAL EN WOW! LLEGA **CHAT VIVO** (v1.0.6.0)
 > **¡Somos los primeros del mundo en integrar en una sola app oficial el gestor/traductor de AddOns y un traductor bidireccional de chat EN TIEMPO REAL dentro del juego!**
 >
 > * 🌐 **Entiende cualquier idioma al instante:** Todo lo que te escriban en **Susurros, Battle.net, Grupo y Banda** aparece traducido al español al momento mediante el addon puente oficial `AdonnES_PuenteChat`.
@@ -47,7 +47,7 @@
 
 ### ✨ Características Principales
 
-* 💬 **Chat Vivo Bidireccional (¡Novedad v1.0.5.0!):** Traduce automáticamente al español los chats de **Susurros, Battle.net, Grupo y Banda** y responde en español para que el juego hable en el idioma del otro jugador en tiempo real.
+* 💬 **Chat Vivo Bidireccional (¡Novedad v1.0.6.0!):** Traduce automáticamente al español los chats de **Susurros, Battle.net, Grupo y Banda** y responde en español para que el juego hable en el idioma del otro jugador en tiempo real.
 * 🇪🇸 **Traducción Completa al Español (`esES`):** Traduce descripciones, menús, textos y avisos de tus addons manteniendo intacto el código Lua original.
 * 🔍 **Buscador de CurseForge Integrado:** Explora, filtra e instala complementos directamente desde la aplicación con traducción instantánea de los resultados principales.
 * 🔄 **Re-escaneo Automático Post-Actualización:** Tras instalar o actualizar cualquier addon desde Mis AddOns o el buscador, reanaliza tu carpeta al instante para confirmar si requiere nueva traducción.
