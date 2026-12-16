@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9pk2l8nrz5j6?hl=es-es&gl=ES">
-    <img src="https://img.shields.io/badge/Microsoft%20Store-v1.0.7.0-0078D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Store Version" />
+    <img src="https://img.shields.io/badge/Microsoft%20Store-v1.0.10.0-0078D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Store Version" />
   </a>
   <img src="https://img.shields.io/badge/Novedad-Chat%20Vivo%20En%20Tiempo%20Real-F59E0B?style=for-the-badge" alt="Chat Vivo" />
   <img src="https://img.shields.io/badge/Plataforma-Windows%2010%20%2F%2011%20(x64)-1E293B?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
@@ -20,7 +20,7 @@
 ---
 
 > [!IMPORTANT]
-> ### 🚀 ¡HITO MUNDIAL EN WOW! LLEGA **CHAT VIVO** (v1.0.7.0)
+> ### 🚀 ¡HITO MUNDIAL EN WOW! LLEGA **CHAT VIVO** (v1.0.10.0)
 > **¡Somos los primeros del mundo en integrar en una sola app oficial el gestor/traductor de AddOns y un traductor bidireccional de chat EN TIEMPO REAL dentro del juego!**
 >
 > * 🌐 **Entiende cualquier idioma al instante:** Todo lo que te escriban en **Susurros, Battle.net, Grupo y Banda** aparece traducido al español al momento mediante el addon puente oficial `AdonnES_PuenteChat`.
@@ -28,6 +28,11 @@
 > * 🎛️ **Personalizable y cómodo:** Regula tamaño y transparencia del chat flotante, bloquea/desbloquea la ventana con un clic y muévelo dentro del juego con `/apc mover`, `/apc fijar` y `/apc reset`.
 > * 🛡️ **Seguro y limpio:** Sin tocar la memoria del juego y funcionando únicamente con eventos oficiales de chat de WoW y tus envíos manuales.
 > * 🔄 **Re-análisis automático tras actualizar AddOns:** Cada vez que actualizas o instalas un addon desde CurseForge, AdonnES reanaliza tus carpetas automáticamente para avisarte al momento si alguno ha vuelto a necesitar traducción.
+>
+> **📈 Evolución reciente (v1.0.8.0 → v1.0.10.0):**
+> * **v1.0.8.0:** Traducción instantánea de adaptadores oficiales sin IA cuando no hay cadenas nuevas; adaptador oficial `ForeverAuras`; selector de carpeta inicial en Equipo; rotación de APIs ampliada sin errores técnicos visibles en el chat; susurros mejorados (`/apcw` y Battle.net); ficha de CurseForge no bloqueante con galería centrada y carrusel; puntero corregido y opacidad inicial al 10 %.
+> * **v1.0.9.0:** Puente `AdonnES_PuenteChat v1.0.9.0` con sincronización automática por versión y respaldo UAC sin fallos silenciosos; libre superposición entre todas las ventanas de gestión (Principal, Mis AddOns, Buscador y Fichas); icono 🌐 en el selector de idioma Auto; rotación ampliada de 10 APIs por proveedor (Groq, Gemini y Cloudflare); y adaptador dedicado `ForeverAuras` con verificación de módulos.
+> * **v1.0.10.0:** Sincronización en tiempo real entre usuarios con `AdonnES_PuenteChat v1.0.10.0` (envío y muestra atómica de español original + traducción sin gasto de IA); rotación equilibrada de 6 proveedores con seguimiento persistente de cuota restante (DeepL API Free, Google Apps Script x10, Zhipu AI x10, Groq x10, Gemini x10 y Cloudflare x10); nuevos adaptadores oficiales `AutoLooter` y `BiS-Tooltip` sin consumo de IA y mejoras en el adaptador genérico.
 
 ---
 
